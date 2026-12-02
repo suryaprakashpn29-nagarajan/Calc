@@ -1,0 +1,60 @@
+.body
+{
+    display: flex;
+    justify-content: left;
+    align-items: rightr;
+    background-color: aqua;
+    margin:0;
+}
+.container
+{
+    width: 300px;
+    border-radius: 10px;
+    background-color:olive;
+    padding: 20px;
+    box-shadow: 4px 4px 10px rgb(136, 94, 174);
+}
+.display
+{
+    height: 60px;
+    font-size:24px;
+    text-align: right;
+    padding: 5px;
+    background-color: darkslategrey;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    overflow: auto;
+}
+.parent
+{
+
+    display: flex;
+    flex-direction: column;
+    grid-template-columns: repeat(4,3fr);
+    gap:5px;
+}
+.child-1, .child-2, .child-3 , .child-4
+{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+button
+{
+    height: 80px;
+    width:70px;
+    font-size: 25px;
+    border-radius: 5px;
+    cursor:pointer;
+    background-color: blueviolet;
+}
+footer
+{    
+    position:fixed;
+    bottom:0;
+    left:0;
+    background-color:limegreen;
+    width:100%
+}
+  
